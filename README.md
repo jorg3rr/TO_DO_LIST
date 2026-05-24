@@ -176,7 +176,7 @@ flutter doctor
 ## Clonar el repositorio
 
 ```bash
-git clone URL_DEL_REPOSITORIO
+git clone https://github.com/jorg3rr/TO_DO_LIST.git
 cd TO_DO_LIST
 ```
 
