@@ -393,7 +393,9 @@ Flutter consume la API mediante HTTP.
 Ejemplo:
 
 ```text
-GET http://localhost:8000/api/tareas/
+GET http://localhost:8000/api/todo/
+
+(ESTO AUN NO FUNCIONA)
 ```
 
 ---
