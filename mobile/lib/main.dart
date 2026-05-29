@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+
 import 'screens/home_screen.dart';
 
 void main() {
@@ -10,11 +11,15 @@ class MyApp extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
+
     return MaterialApp(
       debugShowCheckedModeBanner: false,
-      title: 'TO DO LIST',
 
-      theme: ThemeData(primarySwatch: Colors.blue),
+      title: 'To Do List',
+
+      theme: ThemeData(
+        fontFamily: 'Roboto',
+      ),
 
       home: const HomeScreen(),
     );
